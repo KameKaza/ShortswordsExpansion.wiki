@@ -14,6 +14,7 @@
 
 ### 0.1.1
 * Added the Hallowed Shortsword as a preview to the 0.2.0 update, but it is unobtainable.
+
 **THIS UPDATE WAS NEVER RELEASED TO THE MOD BROWSER.**
 
 ### 0.1.0 Initial Release
